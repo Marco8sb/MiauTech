@@ -3,71 +3,138 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Miau-Traductor 3000</title>
+    <title>Miau-Traductor 3000 | El Futuro Felino</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <nav class="navbar navbar-expand-lg fixed-top navbar-light bg-light">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="#">🐱 MiauTech</a>
+            <a class="navbar-brand fw-bold text-primary" href="index.html">
+                <i class="bi bi-robot"></i> MiauTech
+            </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto align-items-center">
-                    <ul class="navbar-nav ms-auto align-items-center">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
                     <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
                     <li class="nav-item"><a class="nav-link" href="resenas.html">Reseñas</a></li>
-                    <li class="nav-item"><a class="nav-link" href="cotizacion.html">Cotización</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#features">Características</a></li>
-                    <li class="nav-item ms-2">
-                        <button id="darkModeBtn" class="btn btn-outline-light btn-sm">🌙 Modo Oscuro</button>
+                    <li class="nav-item"><a class="nav-link" href="cotizacion.html">Precios</a></li>
+                    <li class="nav-item ms-3">
+                        <button id="darkModeBtn" class="btn btn-outline-dark btn-sm rounded-circle">🌙</button>
                     </li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <header class="hero-section bg-light" id="hero">
-        <div class="container">
-            <h1 class="display-3 fw-bold">Miau-Traductor 3000</h1>
-            <p class="lead mb-4">Descubre por qué tu gato te mira así.</p>
-            <button class="btn btn-success btn-lg px-5" data-bs-toggle="modal" data-bs-target="#contactoModal">
-                ¡Lo quiero ahora!
-            </button>
+    <header class="hero-section">
+        <div class="container reveal active">
+            <span class="badge bg-secondary mb-3 rounded-pill px-3 py-2">Versión 3.0 Ya disponible</span>
+            <h1 class="display-3 hero-title mb-4">Entiende a tu Gato.<br>Finalmente.</h1>
+            <p class="lead text-muted mb-5 mx-auto" style="max-width: 600px;">
+                Utilizamos redes neuronales avanzadas para traducir "Miau" a "Humano". 
+                Deja de adivinar si quiere comida o dominar el mundo.
+            </p>
+            <div class="d-flex justify-content-center gap-3">
+                <button class="btn btn-primary btn-lg shadow-lg" data-bs-toggle="modal" data-bs-target="#contactoModal">
+                    <i class="bi bi-cart-fill me-2"></i> Comprar Ahora
+                </button>
+                <a href="#features" class="btn btn-outline-secondary btn-lg rounded-pill">Saber más</a>
+            </div>
         </div>
     </header>
 
     <section id="features" class="container my-5">
-        <h2 class="text-center mb-5">Tecnología Felina Avanzada</h2>
-        <div class="row">
-            <div class="col-md-4 mb-4">
-                <div class="card h-100 text-center p-4 shadow-sm">
-                    <div class="cat-icon">🔊</div>
-                    <div class="card-body">
-                        <h3 class="card-title">Traducción HD</h3>
-                        <p class="card-text">Micrófono de alta sensibilidad. Capta hasta el ronroneo más silencioso.</p>
+        <div class="row g-4">
+            <div class="col-md-4 reveal">
+                <div class="card h-100 text-center p-5">
+                    <div class="feature-icon"><i class="bi bi-mic-fill"></i></div>
+                    <h3 class="h4 fw-bold">Traducción HD</h3>
+                    <p class="text-muted">Micrófono de espectro completo que capta ronroneos subsónicos y maullidos ultrasónicos.</p>
+                </div>
+            </div>
+            <div class="col-md-4 reveal">
+                <div class="card h-100 text-center p-5">
+                    <div class="feature-icon"><i class="bi bi-cpu-fill"></i></div>
+                    <h3 class="h4 fw-bold">Chip Cat-GPT</h3>
+                    <p class="text-muted">Procesador dedicado que interpreta sarcasmo, hambre y desprecio con 99% de precisión.</p>
+                </div>
+            </div>
+            <div class="col-md-4 reveal">
+                <div class="card h-100 text-center p-5">
+                    <div class="feature-icon"><i class="bi bi-lightning-charge-fill"></i></div>
+                    <h3 class="h4 fw-bold">Batería Infinita</h3>
+                    <p class="text-muted">Sistema de carga cinética. Se carga cada vez que tu gato tira algo de la mesa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-light py-5 my-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5 reveal">¿Cómo funciona?</h2>
+            <div class="row align-items-center reveal">
+                <div class="col-md-6">
+                    <img src="https://placecats.com/500/400" class="img-fluid rounded-4 shadow" alt="Gato con collar">
+                </div>
+                <div class="col-md-6 mt-4 mt-md-0">
+                    <ul class="list-unstyled">
+                        <li class="d-flex mb-4">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 40px; height: 40px; flex-shrink: 0;">1</div>
+                            <div>
+                                <h5>Coloca el collar</h5>
+                                <p class="text-muted">Es ligero, hipoalergénico y resistente a arañazos.</p>
+                            </div>
+                        </li>
+                        <li class="d-flex mb-4">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 40px; height: 40px; flex-shrink: 0;">2</div>
+                            <div>
+                                <h5>Sincroniza la App</h5>
+                                <p class="text-muted">Conecta vía Bluetooth a tu iPhone o Android.</p>
+                            </div>
+                        </li>
+                        <li class="d-flex">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 40px; height: 40px; flex-shrink: 0;">3</div>
+                            <div>
+                                <h5>Descubre la verdad</h5>
+                                <p class="text-muted">Lee en tiempo real lo que tu gato piensa de tu decoración.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-5 reveal">
+        <h2 class="text-center fw-bold mb-4">Preguntas Frecuentes</h2>
+        <div class="accordion shadow-sm" id="faqAccordion">
+            <div class="accordion-item border-0 mb-2 rounded overflow-hidden">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                        ¿Traduce maullidos de perros?
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body text-muted">
+                        No. Nuestra tecnología es exclusiva para la complejidad superior de la mente felina.
                     </div>
                 </div>
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="card h-100 text-center p-4 shadow-sm">
-                    <div class="cat-icon">🧠</div>
-                    <div class="card-body">
-                        <h3 class="card-title">IA Gatuna</h3>
-                        <p class="card-text">Nuestra Inteligencia Artificial aprendió viendo 1 millón de videos de gatos.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4 mb-4">
-                <div class="card h-100 text-center p-4 shadow-sm">
-                    <div class="cat-icon">⚡</div>
-                    <div class="card-body">
-                        <h3 class="card-title">Carga Solar</h3>
-                        <p class="card-text">Se carga mientras tu gato duerme al sol (o sea, todo el día).</p>
+            <div class="accordion-item border-0 mb-2 rounded overflow-hidden">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                        ¿Es resistente al agua?
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body text-muted">
+                        Sí, resiste salpicaduras de agua y baba de gato, pero no lo metas en la lavadora.
                     </div>
                 </div>
             </div>
@@ -75,31 +142,33 @@
     </section>
 
     <div class="modal fade" id="contactoModal" tabindex="-1">
-        <div class="modal-dialog">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title">Encarga tu Miau-Traductor</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-bold">Únete a la lista de espera</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
                 </div>
                 <div class="modal-body">
                     <form id="contactForm">
-                        <div class="mb-3">
-                            <label for="email" class="form-label">Correo Electrónico</label>
-                            <input type="email" class="form-control" id="email" placeholder="nombre@ejemplo.com" required>
+                        <div class="form-floating mb-3">
+                            <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+                            <label for="email">Tu Correo Electrónico</label>
                         </div>
-                        <div class="mb-3">
-                            <label for="catName" class="form-label">Nombre de tu gato</label>
-                            <input type="text" class="form-control" id="catName" required>
+                        <div class="form-floating mb-3">
+                            <input type="text" class="form-control" id="catName" placeholder="Michi" required>
+                            <label for="catName">Nombre del Gato</label>
                         </div>
-                        <button type="submit" class="btn btn-primary w-100">Enviar Pedido</button>
+                        <button type="submit" class="btn btn-primary w-100 py-2">Reservar Miau-Traductor</button>
                     </form>
                 </div>
             </div>
         </div>
     </div>
 
-    <footer class="bg-dark text-white text-center py-4 mt-5">
-        <p class="mb-0">© 2025 MiauTech. Hecho con HTML, Bootstrap y mucho pelo de gato.</p>
+    <footer class="text-center py-4 mt-5">
+        <div class="container">
+            <p class="text-muted mb-0">© 2025 MiauTech Inc. | Diseñado con <i class="bi bi-heart-fill text-danger"></i> para los michis.</p>
+        </div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
